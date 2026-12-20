@@ -24,7 +24,7 @@ in
         pname = "rutter";
         inherit version;
         src = lib.sources.cleanSource inputs.self;
-        vendorHash = "sha256-SeLkIy5K7MtcfehxftOSknksf8omzGMwwiSITsBn6O4=";
+        vendorHash = "sha256-IfDNMSmY8krJerE/2xSkc+Lwx1W1lkxH5sbxjvU5EwI=";
         ldflags = [
           "-s"
           "-w"
